@@ -1,3 +1,11 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: plans-and-scaffolding
+status: backlog
+owner: noclickops
+---
+
 # Investigate: scaffold the AI-developer workflow + Docusaurus stack into other projects
 
 > **IMPLEMENTATION RULES:** Before implementing the plans that come out of this investigation, read and follow:
@@ -5,7 +13,7 @@
 > - [WORKFLOW.md](../../WORKFLOW.md) — the implementation process
 > - [PLANS.md](../../PLANS.md) — plan structure and best practices
 
-## Status: Backlog — 4 PLANs scoped, ready to ship
+*Status note:* 4 PLANs scoped, ready to ship
 
 **Goal**: Make noclickops install only what users need (PLAN-A), and add three commands that copy the noclickops AI-developer workflow + Docusaurus docs stack into other projects so they can adopt the same way of working (PLAN-B/C/D).
 

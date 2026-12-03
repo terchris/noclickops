@@ -1,11 +1,17 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: uis-lessons
+status: backlog
+owner: noclickops
+---
+
 # Investigate: Lessons from UIS — patterns to adopt for noclickops
 
 > **IMPLEMENTATION RULES:** Before implementing the plans that come out of this investigation, read and follow:
 >
 > - [WORKFLOW.md](../../WORKFLOW.md) — the implementation process
 > - [PLANS.md](../../PLANS.md) — plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Survey the [Urbalurba Infrastructure Stack (UIS)](https://github.com/helpers-no/urbalurba-infrastructure) — a substantial sister project with a mature CLI for managing Kubernetes-based developer infrastructure — and identify which of its patterns to **adopt** for `noclickops` v1, which to **defer**, and which to **deliberately diverge** from. Findings here feed back as edits into [`INVESTIGATE-noclickops.md`](INVESTIGATE-noclickops.md).
 

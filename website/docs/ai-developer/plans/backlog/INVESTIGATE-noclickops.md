@@ -1,11 +1,17 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: noclickops
+status: backlog
+owner: noclickops
+---
+
 # Investigate: `noclickops` v1 — portable script suite for "no clickops" operations
 
 > **IMPLEMENTATION RULES:** Before implementing the plans that come out of this investigation, read and follow:
 >
 > - [WORKFLOW.md](../../WORKFLOW.md) — the implementation process
 > - [PLANS.md](../../PLANS.md) — plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Design and ship the **v1** of `noclickops` — a portable script suite that automates the day-to-day developer operations across many repos (open PR, merge PR, deploy, scaffold a service, tail logs, see what's deployed, open a shell). **Installed once per developer machine**, **operates on whichever git repo the developer is currently in**, **wraps existing automation rather than re-implementing it**, **works on macOS / Linux / Windows**.
 
