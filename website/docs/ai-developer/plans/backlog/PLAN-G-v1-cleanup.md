@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: G-v1-cleanup
+status: backlog
+owner: noclickops
+---
+
 # PLAN-G — v1 cleanup (remove the orphan v1 lib + rename v2 back)
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) — the implementation process
 > - [PLANS.md](../../PLANS.md) — plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Remove the orphan v1 lib files (`lib/service.sh`, `lib/service.ps1`) that no `bin/*.sh` sources anymore after PLAN-D landed. Then rename `lib/service-v2.sh` → `lib/service.sh` so the canonical lib name reflects the only lib. This closes the v1→v2 transition cleanly.
 

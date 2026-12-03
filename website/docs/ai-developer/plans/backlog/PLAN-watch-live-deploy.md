@@ -1,11 +1,18 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: watch-live-deploy
+status: parked
+owner: noclickops
+investigation: new-target-structure
+---
+
 # PLAN: `noclickops deploy --watch-live` — poll a deploy until the public endpoint is reachable
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 >
 > - [WORKFLOW.md](../../WORKFLOW.md)
 > - [PLANS.md](../../PLANS.md)
-
-## Status: Backlog
 
 **Goal**: Add a `--watch-live` flag to `noclickops deploy` that polls the full deployment chain (pipeline → downstream → container app → ingress → firewall → DNS → HTTPS) and reports progress until the public endpoint actually serves traffic. Covers the case the Azure engineer flagged: first-time deploys of public-endpoint services take ~1 hour while the firewall/WAF registers the new hostname.
 
@@ -90,3 +97,7 @@ Triggers the deploy pipeline (same as `--watch`), then polls in layers until the
 - Building this for the v1.x FRT layout — only ships as part of v2.
 - A separate `noclickops wait <svc> <env>` command — covered by `--watch-live` on `deploy`.
 - Failure / rollback handling — single happy-path polling; failures get reported, not remediated.
+
+## Why it is parked
+
+deferred, not required for v2 cutover
