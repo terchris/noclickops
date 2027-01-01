@@ -126,7 +126,7 @@ bash tests/run-all.sh
 
 ### Working on the docs site
 
-`website/` is a Docusaurus app — `cd website && npm install && npm start`. Full instructions in [`project-noclickops.md`](website/docs/ai-developer/project-noclickops.md#working-on-the-docs-site).
+`website/` is a Docusaurus app — `cd website && npm install && npm start`. Full instructions in [`project.md`](website/docs/ai-developer/project.md#working-on-the-docs-site).
 
 ## License
 
